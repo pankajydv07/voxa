@@ -1,0 +1,30 @@
+# Voxa
+
+## Node
+node_modules/
+dist/
+
+## Tauri / Rust
+src-tauri/target/
+src-tauri/gen/
+
+## Python
+backend/venv/
+backend/__pycache__/
+backend/app/__pycache__/
+backend/app/**/__pycache__/
+backend/data/
+*.pyc
+*.pyo
+
+## Environment
+.env
+*.env.local
+
+## OS
+.DS_Store
+Thumbs.db
+
+## IDE
+.vscode/
+.idea/
