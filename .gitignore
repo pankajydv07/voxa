@@ -7,7 +7,7 @@ dist/
 ## Tauri / Rust
 src-tauri/target/
 src-tauri/gen/
-
+backend/gen-lang-client-0984354674-ea557af59d84 (1).json
 ## Python
 backend/venv/
 backend/__pycache__/
